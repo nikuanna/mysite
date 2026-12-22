@@ -35,7 +35,7 @@ SELF_NAMES = {'анна никулина', 'anna nikulina'}
 TITLE_FIXES = {'Искусственный интеллект билет в будущее': 'Искусственный интеллект: билет в будущее'}
 KEEP_CASE = {'сд': 'СД', 'm&a': 'M&A', 'ии': 'ИИ', 'китай': 'Китай', 'китае': 'Китае', 'китая': 'Китая',
              'россия': 'Россия', 'россии': 'России', 'mena': 'MENA', 'ai': 'AI', 'it': 'IT', 'ит': 'ИТ',
-             'china': 'China', 'russia': 'Russia', 'uae': 'UAE', 'dubai': 'Dubai'}
+             'ipo': 'IPO', 'china': 'China', 'russia': 'Russia', 'uae': 'UAE', 'dubai': 'Dubai'}
 
 
 def sentence_case(title):
@@ -64,11 +64,13 @@ EN_TITLES = {
     'KyPmCVrwbLU': 'A strategy for country living',
     '8VpxzIJPAVs': 'Artificial intelligence: a ticket to the future',
     'xlhwJ3_e-nw': 'How to expand your business into China',
+    'ucuQCbXhjzE': 'Windows of opportunity: IPO or M&A',
 }
 EN_GUESTS = {
     'Павел Викторов': 'Pavel Viktorov', 'Артём Лукин': 'Artem Lukin', 'Артем Лукин': 'Artem Lukin',
     'Артём Бабинов': 'Artem Babinov', 'Артем Бабинов': 'Artem Babinov', 'Иван Скавыш': 'Ivan Skavysh',
     'Евгений Антифеев': 'Evgeny Antifeev', 'Тимур Эль-Гохари': 'Timur El-Gohary', 'Виктор Соковнин': 'Viktor Sokovnin',
+    'Илья Шумов': 'Ilya Shumov',
 }
 
 
